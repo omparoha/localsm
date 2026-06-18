@@ -11,7 +11,6 @@ const Careers = () => {
   return (
     <div className="careers-container">
       
-      
       <section className="careers-hero">
         <div className="hero-glow-effect"></div>
         <div className="hero-content">
@@ -20,7 +19,7 @@ const Careers = () => {
             Building the Next Era of E-Commerce. Together.
           </h1>
           <p className="hero-subtitle">
-            We don’t just move products—we shape how communities shop, interact, and grow online. Discover what makes us tick and find your place in our story.
+            We don{"'"}t just move products—we shape how communities shop, interact, and grow online. Discover what makes us tick and find your place in our story.
           </p>
           <button onClick={handleRedirect} className="cta-button-large">
             Search Open Roles &rarr;
@@ -28,10 +27,8 @@ const Careers = () => {
         </div>
       </section>
 
-      
       <main className="main-content-wrapper">
         <article className="blog-article-card">
-          
           
           <div className="article-header">
             <h2 className="article-main-heading">
@@ -42,14 +39,13 @@ const Careers = () => {
             </p>
           </div>
 
-          
           <div className="article-body">
             <p className="intro-paragraph">
               At <span className="highlight-text bold">localSM</span>, we started with a simple belief: e-commerce should be agile, deeply connected, and built for scale without losing its core human touch. 
             </p>
             
             <p>
-              The digital retail landscape moves incredibly fast. What worked yesterday won't cut it tomorrow. That's why we've deliberately structured our team to bypass rigid corporate bureaucracy. We thrive on experimentation, data-backed decisions, and absolute ownership over our code, designs, and growth strategies.
+              The digital retail landscape moves incredibly fast. What worked yesterday won{"'"}t cut it tomorrow. That{"'"}s why we{"'"}ve deliberately structured our team to bypass rigid corporate bureaucracy. We thrive on experimentation, data-backed decisions, and absolute ownership over our code, designs, and growth strategies.
             </p>
 
             <h3 className="section-subheading">Our Three Non-Negotiable Core Pillars</h3>
@@ -76,12 +72,12 @@ const Careers = () => {
               </div>
             </div>
 
-            <h3 className="section-subheading">What It’s Really Like on the Inside</h3>
+            <h3 className="section-subheading">What It{"'"}s Really Like on the Inside</h3>
             <p>
-              We are a remote-first workspace that respects your focus hours. We don’t monitor tracking metrics or demand performative green status bubbles on Slack. We look at output, quality, and how we collaborate to bring value to our e-commerce platform. 
+              We are a remote-first workspace that respects your focus hours. We don{"'"}t monitor tracking metrics or demand performative green status bubbles on Slack. We look at output, quality, and how we collaborate to bring value to our e-commerce platform. 
             </p>
             <p>
-              You'll join engineering standups that focus directly on architecture and clean system design, marketing syncs that push the envelope of creative growth, and product sprints where everyone's voice counts.
+              You{"'"}ll join engineering standups that focus directly on architecture and clean system design, marketing syncs that push the envelope of creative growth, and product sprints where everyone{"'"}s voice counts.
             </p>
 
             <blockquote className="article-quote">
@@ -90,7 +86,7 @@ const Careers = () => {
 
             <h3 className="section-subheading">Ready to Write the Next Chapter?</h3>
             <p>
-              We are consistently expanding our engineering, product, operations, and creative teams. If you’re looking for a culture that challenges you to be a sharper builder and thinker every day, we would love to have you.
+              We are consistently expanding our engineering, product, operations, and creative teams. If you{"'"}re looking for a culture that challenges you to be a sharper builder and thinker every day, we would love to have you.
             </p>
           </div>
 
