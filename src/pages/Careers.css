@@ -1,0 +1,291 @@
+/* Custom styling resetting & base layout rules */
+.careers-container {
+  background-color: #0b1329; /* Matches your landing page dark navy background */
+  min-height: 100vh;
+  color: #94a3b8; /* Clean readable slate text */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Hero Banner Layout */
+.careers-hero {
+  background: linear-gradient(135deg, #0f172a, #0b1329); /* Navy dark gradient matching your site */
+  color: #ffffff;
+  padding: 6rem 1.5rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.hero-glow-effect {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 24rem;
+  height: 24rem;
+  background-color: rgba(245, 158, 11, 0.05); /* Amber orange ambient glow */
+  border-radius: 50%;
+  filter: blur(64px);
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  max-width: 48rem;
+  margin: 0 auto;
+  z-index: 10;
+}
+
+.hero-badge {
+  color: #f59e0b; /* Brand Amber Orange */
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  background-color: rgba(245, 158, 11, 0.1);
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(245, 158, 11, 0.2);
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+@media (min-width: 768px) {
+  .hero-title {
+    font-size: 3.75rem;
+  }
+}
+
+.hero-subtitle {
+  font-size: 1.125rem;
+  color: #cbd5e1;
+  max-width: 42rem;
+  margin: 0 auto 2rem auto;
+  font-weight: 300;
+  line-height: 1.625;
+}
+
+/* Button Stylings */
+.cta-button-large {
+  background-color: #f59e0b; /* Brand Amber Orange Button */
+  color: #0f172a; /* Dark navy text inside button */
+  font-weight: 700;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  box-shadow: 0 10px 15px -3px rgba(245, 158, 11, 0.2);
+  transition: all 0.15s ease-in-out;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.cta-button-large:hover {
+  background-color: #d97706; /* Rich darker amber hover */
+  transform: translateY(-2px);
+}
+
+/* Content Frame rules */
+.main-content-wrapper {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+.blog-article-card {
+  background-color: #111827; /* Rich dark container */
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+@media (min-width: 768px) {
+  .blog-article-card {
+    padding: 3rem;
+  }
+}
+
+.article-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  padding-bottom: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.article-main-heading {
+  font-size: 1.875rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 0.5rem 0;
+}
+
+.article-meta {
+  font-size: 0.875rem;
+  color: #64748b;
+  margin: 0;
+}
+
+.highlight-text {
+  color: #f59e0b; /* Brand Amber Highlight text */
+}
+
+.highlight-text.bold {
+  font-weight: 700;
+}
+
+/* Article Body typography controls */
+.article-body p {
+  margin-bottom: 1.5rem;
+  line-height: 1.75;
+  font-size: 1rem;
+  color: #cbd5e1;
+}
+
+@media (min-width: 768px) {
+  .article-body p {
+    font-size: 1.125rem;
+  }
+}
+
+.article-body .intro-paragraph {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.section-subheading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Pillars grid UI blocks */
+.pillars-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+@media (min-width: 768px) {
+  .pillars-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.pillar-card {
+  padding: 1.25rem;
+  border-radius: 1rem;
+  background-color: #1f2937; /* Slightly lighter card dark accent */
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.pillar-icon {
+  font-size: 1.5rem;
+}
+
+.pillar-title {
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0.5rem 0 0.25rem 0;
+}
+
+.pillar-desc {
+  font-size: 0.875rem;
+  color: #94a3b8;
+  margin: 0 !important;
+  line-height: 1.5 !important;
+}
+
+/* Blockquote Highlights */
+.article-quote {
+  border-left: 4px solid #f59e0b; /* Amber left accent line */
+  background-color: rgba(245, 158, 11, 0.05); /* Translucent amber container background */
+  padding: 1.25rem;
+  border-top-right-radius: 0.75rem;
+  border-bottom-right-radius: 0.75rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+  color: #e2e8f0;
+  font-weight: 500;
+}
+
+/* Inline CTA Action Panel */
+.inline-cta-banner {
+  margin-top: 3rem;
+  padding: 2rem;
+  border-radius: 1rem;
+  background: linear-gradient(to right, #1f2937, #0f172a);
+  color: #ffffff;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.banner-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+}
+
+@media (min-width: 768px) {
+  .banner-title {
+    font-size: 1.5rem;
+  }
+}
+
+.banner-subtitle {
+  font-size: 0.875rem;
+  color: #94a3b8;
+  max-width: 36rem;
+  margin: 0 auto 1.5rem auto;
+  line-height: 1.5;
+}
+
+.cta-button-small {
+  background-color: #f59e0b; /* Brand Amber Orange Button */
+  color: #0f172a;
+  font-weight: 700;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.875rem;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.cta-button-small:hover {
+  background-color: #d97706;
+}
+
+/* Footer layout element rules */
+.careers-footer {
+  text-align: center;
+  padding: 2.5rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  font-size: 0.75rem;
+  color: #475569;
+}
+
+.footer-link {
+  color: #f59e0b; /* Brand Amber link color */
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}

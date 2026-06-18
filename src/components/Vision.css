@@ -1,0 +1,62 @@
+.vision{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  font-family: sans-serif;
+}
+.vision-container{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  font-family: sans-serif;
+
+}
+.content{
+  flex:1;
+}
+.head{
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 40px;
+  line-height: 1.2;
+}
+.text{
+  font-size: 1.1rem;
+  line-height: 1.7;
+  max-width: 520px; 
+  text-align: left;
+
+}
+.images{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+}
+.dummy-img{
+    
+  width: 100%;
+  height: auto;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  background-color: #eaeaea;
+}
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  
+  .text {
+    margin: 0 auto;
+  }
+}

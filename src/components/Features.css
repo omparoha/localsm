@@ -1,0 +1,101 @@
+.features-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 24px;
+  font-family: sans-serif;
+}
+
+/* Section Header Styling */
+.features-header {
+  text-align: left;
+  margin-bottom: 60px;
+}
+
+.features-badge {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #f97316; /* Utilizing your orange token */
+  background: #fef3c7;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.features-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #111827;
+  letter-spacing: -1px;
+}
+
+/* Grid Layout for Cards */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2x2 Clean Grid Split */
+  gap: 32px;
+}
+
+/* Premium Card Design */
+.feature-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb; /* Soft, sharp border lines instead of heavy shadows */
+  padding: 40px;
+  border-radius: 16px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Micro-interaction line effect on hover */
+.card-accent-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #f59e0b, #f97316);
+  transition: width 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  border-color: #f97316;
+  box-shadow: 0 12px 30px rgba(249, 115, 22, 0.05); /* Very subtle premium glow color */
+}
+
+.feature-card:hover .card-accent-line {
+  width: 100%; /* Line expands all the way when user hovers */
+}
+
+/* Card Content Typography */
+.card-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 14px;
+}
+
+.card-description {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #4b5563; /* Matched muted description text */
+}
+
+/* Clean Responsiveness for Small Displays */
+@media (max-width: 900px) {
+  .features-grid {
+    grid-template-columns: 1fr; /* Stacks to a singular vertical layout on mobile devices */
+    gap: 20px;
+  }
+  
+  .features-header {
+    text-align: center;
+  }
+  
+  .features-title {
+    font-size: 2rem;
+  }
+}

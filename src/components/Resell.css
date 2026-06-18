@@ -1,0 +1,146 @@
+:root {
+  --bg-light: #ffffff;
+  --card-bg: #0f172a; 
+  --card-border: rgba(245, 158, 11, 0.15);
+  --accent-orange: #f59e0b; /* Vibrant LocalSM Orange */
+  --accent-amber: #d97706;  
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+}
+
+.resell-container {
+  min-height: 70vh;
+  width: 100%;
+  background-color: var(--bg-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 24px;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.resell-card {
+  width: 100%;
+  max-width: 1200px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 24px;
+  padding: 60px;
+  box-shadow: 0 30px 60px -15px rgba(245, 158, 11, 0.12);
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.resell-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.resell-tag {
+  color: var(--accent-orange);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.resell-info h2 {
+  color: var(--text-main);
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.resell-gradient-text {
+  background: linear-gradient(90deg, var(--accent-orange), #f97316);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.resell-description {
+  color: var(--text-muted);
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 10px 0;
+}
+
+.resell-features {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.resell-features li {
+  color: #cbd5e1;
+  font-size: 16px;
+  line-height: 1.5;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.resell-checkmark {
+  color: var(--accent-orange);
+  font-weight: bold;
+  margin-top: 2px;
+}
+
+/* Right Side Block with clean actions */
+.resell-action-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+  padding: 20px;
+}
+
+.action-text {
+  color: var(--text-main);
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.resell-cta-btn {
+  width: 100%;
+  max-width: 320px;
+  background: linear-gradient(90deg, var(--accent-orange), var(--accent-amber));
+  color: #0f172a; 
+  font-weight: 700;
+  font-size: 16px;
+  border: none;
+  border-radius: 14px;
+  padding: 18px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.resell-cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(245, 158, 11, 0.4);
+}
+
+
+
+@media (max-width: 968px) {
+  .resell-card {
+    grid-template-columns: 1fr;
+    padding: 40px 24px;
+    gap: 40px;
+  }
+  
+  .resell-info h2 {
+    font-size: 34px;
+  }
+}

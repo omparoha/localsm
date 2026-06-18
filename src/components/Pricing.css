@@ -1,0 +1,209 @@
+.pricing-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 100px 24px;
+  font-family: sans-serif;
+}
+
+.pricing-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.pricing-badge {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #f97316;
+  background: #fef3c7;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.pricing-title {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: #111827;
+  letter-spacing: -1px;
+  margin-bottom: 32px;
+}
+
+/* Toggle Styling Layout */
+.toggle-container {
+  display: inline-flex;
+  background: #f3f4f6;
+  padding: 6px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.toggle-btn {
+  padding: 10px 24px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: transparent;
+  color: #4b5563;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.toggle-btn.active {
+  background: #ffffff;
+  color: #111827;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Grid Layout Matrix */
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  align-items: stretch;
+}
+
+/* Core Card Structure */
+.pricing-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.pricing-card.popular {
+  border: 2px solid #f97316;
+  box-shadow: 0 20px 40px rgba(249, 115, 22, 0.04);
+}
+
+/* Ribbons for Popular Tier */
+.card-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: #f97316;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 9999px;
+}
+
+/* Card Content Typography Elements */
+.plan-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.plan-desc {
+  font-size: 0.95rem;
+  color: #4b5563;
+  line-height: 1.5;
+  min-height: 70px; /* Aligns pricing rows evenly */
+  margin-bottom: 24px;
+}
+
+.price-container {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: 32px;
+}
+
+.price-amt {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #111827;
+}
+
+.price-period {
+  font-size: 1rem;
+  color: #6b7280;
+  font-weight: 500;
+  margin-left: 4px;
+}
+
+/* Features List Box */
+.plan-features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 40px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex-grow: 1; /* Pushes the button cleanly to bottom */
+}
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  font-size: 0.95rem;
+  color: #374151;
+  line-height: 1.4;
+  gap: 12px;
+}
+
+.check-icon {
+  width: 18px;
+  height: 18px;
+  color: #f97316;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Custom Interactive Call-To-Action Button styling */
+.pricing-action-btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+  border: none;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #111827;
+  border: 1px solid #d1d5db;
+}
+
+.btn-outline:hover {
+  background: #f9fafb;
+  border-color: #111827;
+}
+
+.btn-filled {
+  background: #111827;
+  color: #ffffff;
+}
+
+.btn-filled:hover {
+  background: #000000;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Structural Breakpoints */
+@media (max-width: 1024px) {
+  .pricing-grid {
+    grid-template-columns: 1fr; /* Stack vertically if columns run out of room */
+    gap: 24px;
+    max-width: 450px;
+    margin: 0 auto;
+  }
+  
+  .pricing-title {
+    font-size: 2rem;
+  }
+}
